@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta http-equiv="X-UA-Compatible" content="IE=edge">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="generator" content="Asciidoctor 2.0.20">
+<meta name="generator" content="Asciidoctor 2.0.26">
 <title>DMS User Guide</title>
 <style>
 /*! Asciidoctor default stylesheet | MIT License | https://asciidoctor.org */
@@ -115,7 +115,6 @@ h1 strong,h2 strong,h3 strong,#toctitle strong,.sidebarblock>.content>.title str
 :not(pre):not([class^=L])>code{font-size:.9375em;font-style:normal!important;letter-spacing:0;padding:.1em .5ex;word-spacing:-.15em;background:#f7f7f8;border-radius:4px;line-height:1.45;text-rendering:optimizeSpeed}
 pre{color:rgba(0,0,0,.9);font-family:"Droid Sans Mono","DejaVu Sans Mono",monospace;line-height:1.45;text-rendering:optimizeSpeed}
 pre code,pre pre{color:inherit;font-size:inherit;line-height:inherit}
-pre>code{display:block}
 pre.nowrap,pre.nowrap pre{white-space:pre;word-wrap:normal}
 em em{font-style:normal}
 strong strong{font-weight:400}
@@ -139,7 +138,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #content::before{content:none}
 #header>h1:first-child{color:rgba(0,0,0,.85);margin-top:2.25rem;margin-bottom:0}
 #header>h1:first-child+#toc{margin-top:8px;border-top:1px solid #dddddf}
-#header>h1:only-child,body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
+#header>h1:only-child{border-bottom:1px solid #dddddf;padding-bottom:8px}
 #header .details{border-bottom:1px solid #dddddf;line-height:1.45;padding-top:.25em;padding-bottom:.25em;padding-left:.25em;color:rgba(0,0,0,.6);display:flex;flex-flow:row wrap}
 #header .details span:first-child{margin-left:-.125em}
 #header .details span.email a{color:rgba(0,0,0,.85)}
@@ -161,6 +160,7 @@ p a>code:hover{color:rgba(0,0,0,.9)}
 #toctitle{color:#7a2518;font-size:1.2em}
 @media screen and (min-width:768px){#toctitle{font-size:1.375em}
 body.toc2{padding-left:15em;padding-right:0}
+body.toc2 #header>h1:nth-last-child(2){border-bottom:1px solid #dddddf;padding-bottom:8px}
 #toc.toc2{margin-top:0!important;background:#f8f8f7;position:fixed;width:15em;left:0;top:0;border-right:1px solid #e7e7e9;border-top-width:0!important;border-bottom-width:0!important;z-index:1000;padding:1.25em 1em;height:100%;overflow:auto}
 #toc.toc2 #toctitle{margin-top:0;margin-bottom:.8rem;font-size:1.2em}
 #toc.toc2>ul{font-size:.9em;margin-bottom:0}
@@ -217,6 +217,7 @@ table.tableblock.fit-content>caption.title{white-space:nowrap;width:0}
 .literalblock pre,.listingblock>.content>pre:not(.highlight),.listingblock>.content>pre[class=highlight],.listingblock>.content>pre[class^="highlight "]{background:#f7f7f8}
 .literalblock.output pre{color:#f7f7f8;background:rgba(0,0,0,.9)}
 .listingblock>.content{position:relative}
+.listingblock pre>code{display:block}
 .listingblock code[data-lang]::before{display:none;content:attr(data-lang);position:absolute;font-size:.75em;top:.425rem;right:.5rem;line-height:1;text-transform:uppercase;color:inherit;opacity:.5}
 .listingblock:hover code[data-lang]::before{display:block}
 .listingblock.terminal pre .command::before{content:attr(data-prompt);padding-right:.5em;color:inherit;opacity:.5}
@@ -326,7 +327,7 @@ a.image{text-decoration:none;display:inline-block}
 a.image object{pointer-events:none}
 sup.footnote,sup.footnoteref{font-size:.875em;position:static;vertical-align:super}
 sup.footnote a,sup.footnoteref a{text-decoration:none}
-sup.footnote a:active,sup.footnoteref a:active{text-decoration:underline}
+sup.footnote a:active,sup.footnoteref a:active,#footnotes .footnote a:first-of-type:active{text-decoration:underline}
 #footnotes{padding-top:.75em;padding-bottom:.75em;margin-bottom:.625em}
 #footnotes hr{width:20%;min-width:6.25em;margin:-.25em 0 .75em;border-width:1px 0 0}
 #footnotes .footnote{padding:0 .375em 0 .225em;line-height:1.3334;font-size:.875em;margin-left:1.2em;margin-bottom:.2em}
@@ -473,7 +474,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <li><a href="#DARK_STYLE">Dark style</a></li>
 </ul>
 </li>
-<li><a href="#MULTI_STREAM">Multi-stream FT8</a>
+<li><a href="#MULTI_STREAM">Multi-stream for FT8 and FT4</a>
 <ul class="sectlevel2">
 <li><a href="#_how_to_use_it">How to use it</a></li>
 <li><a href="#_settings_on_tab_4">Settings on tab 4</a></li>
@@ -539,7 +540,7 @@ formerly known as <em>WSJT-X Improved</em> and grew out of <em>WSJT-X</em>. DMS 
 official version of the WS project.</p>
 </div>
 <div class="paragraph">
-<p>This guide is based on the WS User Guide and describes DMS 1.4. It explains every
+<p>This guide is based on the WS User Guide and describes DMS 1.5. It explains every
 menu and every setting. All modes and basic operating procedures are the same as in
 WSJT-X; for those, the
 <a href="https://wsjt.sourceforge.io/wsjtx-doc/wsjtx-main-3.0.0-rc1.html">WSJT-X User Guide</a>
@@ -567,7 +568,7 @@ remains the reference.</p>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#MULTI_STREAM">Multi-stream FT8</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#MULTI_STREAM">Multi-stream operation</a></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Work up to 5 callers at the same time, with a queue and automatic logging.</p></td>
 </tr>
 <tr>
@@ -1211,13 +1212,13 @@ See <a href="#MENU_VIEW">View</a>.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="MULTI_STREAM">Multi-stream FT8</h2>
+<h2 id="MULTI_STREAM">Multi-stream for FT8 and FT4</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>With multi-stream FT8 you work up to 5 callers at the same time. Each one gets a <em>stream</em> of
-its own, an FT8 signal on its own audio frequency. Further callers wait in a queue and
+<p>In multi-stream operation you work up to 5 callers at the same time in FT8 or FT4. Each one gets a <em>stream</em> of
+its own, a signal on its own audio frequency. Further callers wait in a queue and
 move up automatically. The other stations need nothing special, they use normal
-FT8. The way of working follows the Multi Answering Protocol of
+FT8 or FT4. The way of working follows the Multi Answering Protocol of
 <a href="https://github.com/LZ2HV/MSHV">MSHV</a> (LZ2HV).</p>
 </div>
 <div class="imageblock text-center">
@@ -1243,7 +1244,8 @@ Stay at the station while <strong>Enable Tx</strong> is on.
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Click <strong>MS</strong>, the button below <strong>H</strong>. DMS switches to FT8 on the standard frequency and shows
+<p>Click <strong>MS</strong>, the button below <strong>H</strong>. If the mode is FT4 it stays, any other one
+changes to FT8. DMS sets the standard frequency and shows
 the table of streams on the right, and the settings and the queue on tab 4 below.</p>
 </li>
 <li>
@@ -1253,7 +1255,7 @@ for FT8 and FT4, for example 14.090 MHz: type <code>14.090</code> into the band 
 </li>
 <li>
 <p>On tab 4 set the number of <strong>Streams</strong>, and with <strong>Tx</strong> the frequency of the first one. Each
-further stream is 60 Hz higher.</p>
+further stream is 60 Hz higher in FT8 and 100 Hz in FT4.</p>
 </li>
 <li>
 <p>Click <strong>Enable Tx</strong>. DMS calls CQ and works the callers.</p>
@@ -1261,11 +1263,12 @@ further stream is 60 Hz higher.</p>
 </ol>
 </div>
 <div class="paragraph">
-<p>Click <strong>MS</strong> again to end this mode. It is off after each program start.</p>
+<p>Click <strong>MS</strong> again, or change the mode, to end multi-stream operation. It is off after each program start.</p>
 </div>
 <div class="paragraph">
 <p>DMS always transmits in the first period, so <strong>Tx even/1st</strong> and <strong>Auto Seq</strong> are locked. The CQ call is
-the text in <strong>Tx6</strong> if it starts with CQ. Multi-stream is not available in contest
+the text in <strong>Tx6</strong> if it starts with CQ. With a special callsign like DL1250PB DMS sends only CQ and the
+callsign, because the message has no room for a grid or for additions like DX. Multi-stream is not available in contest
 modes; Fox or Hound operation ends when you switch it on.</p>
 </div>
 </div>
@@ -2568,7 +2571,7 @@ generated message (Tx1, Tx3 or Tx6) carries your full call.</p></td>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Is this a club station / special event station / DXpedition?</strong></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Allows two streams instead of one on the standard FT8 and FT4 frequencies in
-<a href="#MULTI_STREAM">multi-stream FT8</a>. Off by default. Each configuration has its own
+<a href="#MULTI_STREAM">multi-stream operation</a>. Off by default. Each configuration has its own
 setting, so you can tick it for a club call and not for your own.</p></td>
 </tr>
 </tbody>
@@ -4610,7 +4613,7 @@ contributors are named in <span class="menuseq"><b class="menu">Help</b>&#160;<b
 </div>
 <div class="paragraph">
 <p>This guide is a modified work too: it is based on the guide of WS 3.2.1. For DMS, the chapters on
-differences, installation, multi-stream FT8 and support were added in December 2026 and the other
+differences, installation, multi-stream operation and support were added in December 2026 and the other
 chapters adapted.</p>
 </div>
 <div class="paragraph">
