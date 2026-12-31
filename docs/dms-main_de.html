@@ -474,7 +474,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <li><a href="#DARK_STYLE">Dunkles Design</a></li>
 </ul>
 </li>
-<li><a href="#MULTI_STREAM">Multi-Stream-FT8</a>
+<li><a href="#MULTI_STREAM">Multi-Stream für FT8 und FT4</a>
 <ul class="sectlevel2">
 <li><a href="#_so_geht_es">So geht es</a></li>
 <li><a href="#_einstellungen_auf_registerkarte_4">Einstellungen auf Registerkarte 4</a></li>
@@ -568,7 +568,7 @@ die Referenz.</p>
 </thead>
 <tbody>
 <tr>
-<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#MULTI_STREAM">Multi-Stream-FT8</a></p></td>
+<td class="tableblock halign-left valign-top"><p class="tableblock"><a href="#MULTI_STREAM">Multi-Stream</a></p></td>
 <td class="tableblock halign-left valign-top"><p class="tableblock">Bis zu 5 Anrufer gleichzeitig arbeiten, mit Warteschlange und automatischem Loggen.</p></td>
 </tr>
 <tr>
@@ -1214,13 +1214,13 @@ Siehe <a href="#MENU_VIEW">Ansicht</a>.</p>
 </div>
 </div>
 <div class="sect1">
-<h2 id="MULTI_STREAM">Multi-Stream-FT8</h2>
+<h2 id="MULTI_STREAM">Multi-Stream für FT8 und FT4</h2>
 <div class="sectionbody">
 <div class="paragraph">
-<p>Mit Multi-Stream-FT8 arbeiten Sie bis zu 5 Anrufer gleichzeitig. Jeder bekommt einen
-eigenen <em>Stream</em>, ein FT8-Signal auf eigener Tonfrequenz. Weitere Anrufer warten in einer Warteschlange und
+<p>Im Multi-Stream-Betrieb arbeiten Sie in FT8 oder FT4 bis zu 5 Anrufer gleichzeitig. Jeder bekommt einen
+eigenen <em>Stream</em>, ein Signal auf eigener Tonfrequenz. Weitere Anrufer warten in einer Warteschlange und
 rücken automatisch nach. Die Gegenstationen brauchen dafür nichts Besonderes, sie arbeiten im
-normalen FT8. Die Arbeitsweise folgt dem Multi Answering Protocol von
+normalen FT8 oder FT4. Die Arbeitsweise folgt dem Multi Answering Protocol von
 <a href="https://github.com/LZ2HV/MSHV">MSHV</a> (LZ2HV).</p>
 </div>
 <div class="imageblock text-center">
@@ -1246,7 +1246,8 @@ Bleiben Sie an der Station, solange <strong>Tx aktivieren</strong> eingeschaltet
 <div class="olist arabic">
 <ol class="arabic">
 <li>
-<p>Klicken Sie auf <strong>MS</strong>, die Schaltfläche unter <strong>H</strong>. DMS wechselt zu FT8 auf die Standardfrequenz und
+<p>Klicken Sie auf <strong>MS</strong>, die Schaltfläche unter <strong>H</strong>. In FT4 bleibt DMS in dieser Betriebsart, aus allen
+anderen wechselt es zu FT8. Es stellt die Standardfrequenz ein und
 zeigt rechts die Tabelle der Streams und unten auf Registerkarte 4 die Einstellungen und die Warteschlange.</p>
 </li>
 <li>
@@ -1256,7 +1257,7 @@ für FT8 und FT4, zum Beispiel 14,090 MHz: Tippen Sie <code>14.090</code> in das
 </li>
 <li>
 <p>Stellen Sie auf Registerkarte 4 die Zahl der <strong>Streams</strong> ein und mit <strong>Tx</strong> die Frequenz des
-ersten. Jeder weitere liegt 60 Hz höher.</p>
+ersten. Jeder weitere liegt in FT8 60 Hz höher, in FT4 100 Hz.</p>
 </li>
 <li>
 <p>Klicken Sie auf <strong>Tx aktivieren</strong>. DMS ruft CQ und arbeitet die Anrufer ab.</p>
@@ -1264,7 +1265,7 @@ ersten. Jeder weitere liegt 60 Hz höher.</p>
 </ol>
 </div>
 <div class="paragraph">
-<p>Ein weiterer Klick auf <strong>MS</strong> beendet den Betrieb. Nach jedem Programmstart ist er aus.</p>
+<p>Ein weiterer Klick auf <strong>MS</strong> oder ein Wechsel der Betriebsart beendet den Betrieb. Nach jedem Programmstart ist er aus.</p>
 </div>
 <div class="paragraph">
 <p>DMS sendet immer in der ersten Periode, <strong>Tx gerade/1.</strong> und <strong>Auto-Seq</strong> sind deshalb gesperrt. Als CQ-Ruf dient
@@ -2572,7 +2573,7 @@ erzeugte Nachricht (Tx1, Tx3 oder Tx6) Ihr vollständiges Rufzeichen enthält.</
 </tr>
 <tr>
 <td class="tableblock halign-left valign-top"><p class="tableblock"><strong>Handelt es sich um eine Clubstation / Sonderstation / DXpedition?</strong></p></td>
-<td class="tableblock halign-left valign-top"><p class="tableblock">Erlaubt bei <a href="#MULTI_STREAM">Multi-Stream-FT8</a> auf den Standardfrequenzen für FT8 und FT4 zwei Streams statt
+<td class="tableblock halign-left valign-top"><p class="tableblock">Erlaubt bei <a href="#MULTI_STREAM">Multi-Stream</a> auf den Standardfrequenzen für FT8 und FT4 zwei Streams statt
 einem. Standardmäßig aus. Die Einstellung gilt je Konfiguration,
 Sie können das Häkchen also für ein Clubrufzeichen setzen und für Ihr eigenes weglassen.</p></td>
 </tr>
@@ -4616,7 +4617,7 @@ Mitwirkenden nennt <span class="menuseq"><b class="menu">Hilfe</b>&#160;<b class
 </div>
 <div class="paragraph">
 <p>Auch dieses Handbuch ist eine Bearbeitung: Grundlage ist das Handbuch von WS 3.2.1. Für DMS
-wurden im Dezember 2026 die Kapitel zu Unterschieden, Installation, Multi-Stream-FT8 und Support ergänzt und die
+wurden im Dezember 2026 die Kapitel zu Unterschieden, Installation, Multi-Stream und Support ergänzt und die
 übrigen Kapitel angepasst.</p>
 </div>
 <div class="paragraph">
