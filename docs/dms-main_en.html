@@ -459,6 +459,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <ul class="sectlevel2">
 <li><a href="#CONFIGURATION_SELECTOR">Switching the configuration</a></li>
 <li><a href="#WAIT_FEATURES">Wait features</a></li>
+<li><a href="#CALLERS_ONLY">Enable Tx: red and yellow</a></li>
 <li><a href="#CQ_SELECTOR">CQ: selector and Ignore List</a></li>
 <li><a href="#CQ_CALLERS">Search &amp; Pick</a></li>
 <li><a href="#BEST_SP">Best S+P</a></li>
@@ -877,6 +878,27 @@ switch Tx on: with a callsign in <strong>DX Call</strong>, <strong>Auto Seq</str
 features enabled, and always in Hound mode. Right-click <strong>DX Call</strong> to
 clear <strong>DX Call</strong>, <strong>DX Grid</strong> and the standard messages; this disarms Wait
 and Reply and Wait and Call at once.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="CALLERS_ONLY">Enable Tx: red and yellow</h3>
+<div class="paragraph">
+<p>While <strong>Enable Tx</strong> is red, DMS calls CQ or works a station. A click on the red button only ends calling CQ: the button turns yellow, a QSO
+in progress goes on, and then DMS only works the stations that call you. The <a href="#CQ_SELECTOR"><strong>CQ:</strong> selector</a> decides
+which caller comes first, with <strong>CQ: None</strong> it is the first one. A station you are calling yourself that has not answered yet is not called
+any more. It is the same in <a href="#MULTI_STREAM">multi-stream</a> operation, the queue is still worked, too.</p>
+</div>
+<div class="paragraph">
+<p>A click on the yellow button calls CQ again. <strong>Halt Tx</strong> and a change of the mode switch it off. If nobody calls any more, DMS
+switches off after as many transmit periods as set for the <strong>Tx watchdog</strong> (<a href="#SETTINGS_GENERAL"><strong>General</strong> tab</a>), but not in multi-stream operation. If you
+double-click on a station calling CQ, the button turns red again.</p>
+</div>
+<div class="paragraph">
+<p>If the window <strong>Log QSO</strong> is still open when the next QSO is complete, DMS logs the one before without asking, so that none gets lost.</p>
+</div>
+<div class="paragraph">
+<p>This is available in all modes with <strong>Auto Seq</strong> and the <strong>CQ:</strong> selector, not as Fox or Hound. If Tx is off and the button is yellow because of
+<strong>Wait and Reply</strong> (see <a href="#WAIT_FEATURES">Wait features</a>), DMS still answers only the station in <strong>DX Call</strong>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1299,7 +1321,7 @@ for FT8 and FT4, for example 14.090 MHz: type <code>14.090</code> into the band 
 further stream is 60 Hz higher in FT8 and 100 Hz in FT4.</p>
 </li>
 <li>
-<p>Click <strong>Enable Tx</strong>. DMS calls CQ and works the callers.</p>
+<p>Click <strong>Enable Tx</strong>. DMS calls CQ and works the callers. Another click only ends calling CQ (<a href="#CALLERS_ONLY">yellow button</a>).</p>
 </li>
 </ol>
 </div>

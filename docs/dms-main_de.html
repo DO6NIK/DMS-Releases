@@ -459,6 +459,7 @@ body.book #toc,body.book #preamble,body.book h1.sect0,body.book .sect1>h2{page-b
 <ul class="sectlevel2">
 <li><a href="#CONFIGURATION_SELECTOR">Konfiguration umschalten</a></li>
 <li><a href="#WAIT_FEATURES">Wait-Funktionen</a></li>
+<li><a href="#CALLERS_ONLY">Tx aktivieren: Rot und Gelb</a></li>
 <li><a href="#CQ_SELECTOR">CQ:-Auswahl und Ignorierliste</a></li>
 <li><a href="#CQ_CALLERS">Search &amp; Pick</a></li>
 <li><a href="#BEST_SP">Best S+P</a></li>
@@ -878,6 +879,27 @@ Tx einschalten kann: mit einem Rufzeichen in <strong>DX-Rufzeichen</strong>, ein
 Wait-Funktionen sowie im Hound-Modus immer. Ein Rechtsklick auf <strong>DX-Rufzeichen</strong>
 leert <strong>DX-Rufzeichen</strong>, <strong>DX-Locator</strong> und die Standardnachrichten; damit werden Wait
 and Reply und Wait and Call sofort abgeschaltet.</p>
+</div>
+</div>
+<div class="sect2">
+<h3 id="CALLERS_ONLY">Tx aktivieren: Rot und Gelb</h3>
+<div class="paragraph">
+<p>Ist <strong>Tx aktivieren</strong> rot, ruft DMS CQ oder führt ein QSO. Ein Klick auf den roten Button beendet nur das CQ-Rufen: Der Button wird gelb,
+ein laufendes QSO geht weiter, und danach arbeitet DMS nur noch Stationen ab, die Sie anrufen. Welcher Anrufer zuerst
+an die Reihe kommt, bestimmt die <a href="#CQ_SELECTOR"><strong>CQ:</strong>-Auswahl</a>, bei <strong>CQ: None</strong> ist es der erste. Eine Station, die Sie selbst rufen und die noch nicht
+geantwortet hat, ruft DMS nicht weiter. Bei <a href="#MULTI_STREAM">Multi-Stream</a> geht es genauso, auch die Warteschlange wird noch abgearbeitet.</p>
+</div>
+<div class="paragraph">
+<p>Ein Klick auf den gelben Button ruft wieder CQ. Ganz aus schalten <strong>Tx anhalten</strong> und ein
+Betriebsartwechsel. Meldet sich niemand mehr, schaltet DMS nach so vielen Sendedurchgängen ab, wie beim <strong>Tx-Watchdog</strong>
+(<a href="#SETTINGS_GENERAL">Registerkarte <strong>Allgemein</strong></a>) eingestellt sind, nicht aber bei Multi-Stream. Doppelklicken Sie auf eine Station, die CQ ruft, wird der Button wieder rot.</p>
+</div>
+<div class="paragraph">
+<p>Ist das Fenster <strong>QSO loggen</strong> noch offen, wenn das nächste QSO fertig ist, loggt DMS das vorige ohne Rückfrage, damit keins verloren geht.</p>
+</div>
+<div class="paragraph">
+<p>Das gibt es in allen Betriebsarten mit <strong>Auto-Seq</strong> und <strong>CQ:</strong>-Auswahl, nicht als Fox oder Hound. Ist Tx aus und der Button wegen <strong>Wait and Reply</strong> gelb
+(siehe <a href="#WAIT_FEATURES">Wait-Funktionen</a>), antwortet DMS weiterhin nur der Station in <strong>DX-Rufzeichen</strong>.</p>
 </div>
 </div>
 <div class="sect2">
@@ -1304,7 +1326,7 @@ für FT8 und FT4, zum Beispiel 14,090 MHz: Tippen Sie <code>14.090</code> in das
 ersten. Jeder weitere liegt in FT8 60 Hz höher, in FT4 100 Hz.</p>
 </li>
 <li>
-<p>Klicken Sie auf <strong>Tx aktivieren</strong>. DMS ruft CQ und arbeitet die Anrufer ab.</p>
+<p>Klicken Sie auf <strong>Tx aktivieren</strong>. DMS ruft CQ und arbeitet die Anrufer ab. Ein weiterer Klick beendet nur das CQ-Rufen (<a href="#CALLERS_ONLY">gelber Button</a>).</p>
 </li>
 </ol>
 </div>
